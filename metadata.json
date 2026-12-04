@@ -1,0 +1,6 @@
+{
+  "name": "VietPhrase Gate",
+  "description": "Backend dịch VietPhrase hỗ trợ HTTP GET và POST cho Custom Translate trong game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,10 @@
+{
+  "mode": "vp",
+  "multiMeaningPolicy": "first",
+  "preserveGameTags": true,
+  "capitalizeSentences": true,
+  "removeParticles": true,
+  "defaultResponseFormat": "text",
+  "thuatToanNhan": 3,
+  "convertTradToSimp": true
+}

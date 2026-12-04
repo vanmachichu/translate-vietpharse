@@ -1,0 +1,52 @@
+[
+  {
+    "id": "custom_game",
+    "name": "Thuật ngữ Game & UI",
+    "kind": "names",
+    "filename": "custom_game.txt",
+    "enabled": true,
+    "priority": 1,
+    "builtin": false,
+    "description": "Từ điển tùy biến cho menu, thông báo và thuật ngữ riêng của game."
+  },
+  {
+    "id": "names",
+    "name": "Names (Tên riêng)",
+    "kind": "names",
+    "filename": "names.txt",
+    "enabled": true,
+    "priority": 2,
+    "builtin": true,
+    "description": "Tên nhân vật, địa danh, kỹ năng và chỉ số RPG."
+  },
+  {
+    "id": "luatnhan",
+    "name": "Luật Nhân (Mẫu {0})",
+    "kind": "luatnhan",
+    "filename": "luatnhan.txt",
+    "enabled": true,
+    "priority": 3,
+    "builtin": true,
+    "description": "Quy tắc biến đổi cụm từ chứa biến {0}."
+  },
+  {
+    "id": "vietphrase",
+    "name": "VietPhrase",
+    "kind": "vietphrase",
+    "filename": "vietphrase.txt",
+    "enabled": true,
+    "priority": 4,
+    "builtin": true,
+    "description": "Từ điển cụm từ và ngữ nghĩa tiếng Trung - Việt chuẩn."
+  },
+  {
+    "id": "hanviet",
+    "name": "Hán Việt (Đơn tự)",
+    "kind": "hanviet",
+    "filename": "hanviet.txt",
+    "enabled": true,
+    "priority": 5,
+    "builtin": true,
+    "description": "Phiên âm Hán Việt từng chữ khi các từ điển trên không khớp."
+  }
+]
